@@ -5,8 +5,8 @@ plugins {
 }
 
 dependencies {
-    compileOnly("com.velocitypowered:velocity-api:4.3.1")
-    annotationProcessor("com.velocitypowered:velocity-api:4.3.1")
+    compileOnly("com.velocitypowered:velocity-api:4.4.1")
+    annotationProcessor("com.velocitypowered:velocity-api:4.4.1")
 
     implementation(project(":common:impl"))
     implementation(project(":platform:velocity-api"))
