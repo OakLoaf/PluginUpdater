@@ -6,7 +6,7 @@ plugins {
 }
 
 group = "org.lushplugins"
-version = "5.1.3"
+version = "5.1.4"
 
 allprojects {
     plugins.apply("java-library")
